@@ -61,7 +61,7 @@ What type of news are you interested in today: artificial intelligence
 Top news for 'artificial intelligence':
 
 1. The Future of AI in 2024
-Description: A deep dive into how AI is shaping our world...
+Description: A deep  dive into how AI is shaping our world...
 Read more: https://example.com/ai-future
 
 ------------------------------------------------------------
