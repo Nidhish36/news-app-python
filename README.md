@@ -18,7 +18,7 @@ A lightweight and efficient Python-based news search application that brings the
 
 ### Prerequisites
 
-- **Python 3.6+**: Make sure you have Python installed. You can check by running `python --version`.
+- **Python 3.6+**: Make sure  you have Python installed. You can check by running `python --version`.
 - **API Key**: You'll need an API key from [NewsAPI.org](https://newsapi.org/).
 
 ### Installation
